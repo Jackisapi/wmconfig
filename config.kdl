@@ -8,6 +8,12 @@
 // https://yalter.github.io/niri/Configuration:-Input
 prefer-no-csd
 
+environment {
+	DISPLAY ":1"
+	QT_QPA_PLATFORMTHEME "qt5ct"
+	_JAVA_AWT_WM_NONREPARENTING "1"
+	XDG_CURRENT_DESKTOP "sway"
+}
 
 input {
     keyboard {
@@ -294,7 +300,7 @@ layout {
 // Note that running niri as a session supports xdg-desktop-autostart,
 // which may be more convenient to use.
 // See the binds section below for more spawn examples.
-spawn-sh-at-startup "wayle shell"
+spawn-at-startup "wayle" "panel" "start"
 // This line starts waybar, a commonly used bar for Wayland compositors.
 
 // To run a shell command (with variables, pipes, etc.), use spawn-sh-at-startup:
