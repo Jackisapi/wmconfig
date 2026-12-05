@@ -1,0 +1,62 @@
+[bar]
+scale = 0.800000011920929
+module-gap = 1.0
+bg = "#33005d"
+background-opacity = 19
+border-color = "bg-base"
+rounding = "sm"
+
+[[bar.layout]]
+monitor = "DP-1"
+show = true
+left = []
+center = [
+    "clock",
+    "media",
+    { name = "group", modules = [] },
+]
+
+[[bar.layout.right]]
+name = "Signals"
+modules = [
+    "bluetooth",
+    "network",
+]
+
+[[bar.layout.right]]
+name = "Audio"
+modules = [
+    "microphone",
+    "volume",
+]
+
+[[bar.layout]]
+monitor = "*"
+show = false
+left = ["media"]
+center = ["clock"]
+right = [
+    "battery",
+    "bluetooth",
+    "network",
+    "microphone",
+    "volume",
+]
+
+[styling]
+matugen-scheme = "content"
+pywal-saturation = 0.7962962962962963
+
+[styling.palette]
+primary = "#c061cb"
+red = "#2ec27e"
+
+[[wallpaper.monitors]]
+name = "HDMI-A-1"
+fit-mode = "fill"
+wallpaper = "/home/jack/Downloads/wifefall.jpg"
+
+[[wallpaper.monitors]]
+name = "DP-1"
+fit-mode = "fill"
+wallpaper = "/home/jack/Downloads/375086.jpg"
